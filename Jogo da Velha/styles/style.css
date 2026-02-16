@@ -1,0 +1,68 @@
+body{
+    text-align: center;
+}
+
+h1 {
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+}
+
+@keyframes flop {
+    0% {font-size: 0px;}
+    50% {font-size: 25px}
+    75% {font-size: 60px}
+    100% {font-size: 50px}
+}
+
+.square{
+    width: 100px;
+    height: 100px;
+    background-color: cadetblue;
+    border: 1px solid gray;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.o{
+    position: relative;
+}
+
+.o:after{
+    position: absolute;
+    content: "\26AA";
+    font-size: 50px;
+    line-height: 100px;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    animation-name: flop;
+    animation-duration: 0.1s;
+}
+
+.x{
+    position: relative;
+}
+
+.x:after{
+    position: absolute;
+    content: "\274C";
+    font-size: 50px;
+    line-height: 100px;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    animation-name: flop;
+    animation-duration: 0.15s;
+}
+
+button {
+    margin-top: 50px;
+    width: 65px;
+    font-size: 50px;
+    background-color: rgba(171, 202, 97, 0.301);
+    border: none;
+    box-shadow: 5px 5px 5px #ccc;
+    border-radius: 50%;
+    cursor: pointer;
+}
